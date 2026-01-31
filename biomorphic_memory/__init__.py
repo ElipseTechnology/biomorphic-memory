@@ -551,3 +551,22 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# ==============================================================================
+# PATTERN MEMORY EXPORTS
+# ==============================================================================
+
+try:
+    from .patterns import (
+        Pattern,
+        Prediction,
+        PatternStore,
+        learn_pattern,
+        predict,
+        before_response,
+        after_response,
+        update_accuracy,
+        format_predictions_for_context,
+    )
+except ImportError:
+    pass  # patterns module not available
